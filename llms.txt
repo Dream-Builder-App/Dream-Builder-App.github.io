@@ -4,7 +4,7 @@
 
 Sleep Sounds – Restful Night (Finnish name: Uniäänet – Levollinen yö) is an Android app with 23 calming nature sounds — rain, rain on a roof, fireplace, stream, ocean, wind and thunder — for sleep and for masking everyday noise. The sounds are built into the app, so they work offline. There is a mixer (up to five sounds at once), a sleep timer with a gentle fade-out, and lock-screen play and pause. No ads, no tracking, no account. The app does not include white noise, and it is not a medical app. Try it free on Google Play: a 7-day trial starts on first launch, then a monthly subscription at the price shown in the store.
 
-Life Happenings (Finnish name: Merkkipäivät) is a countdown app for birthdays, anniversaries and other important dates. It is coming soon to Google Play.
+Life Happenings (Finnish name: Merkkipäivät – Muistuttaja) is an Android countdown app for birthdays, anniversaries and other important dates. It is not a calendar: it shows only the dates that matter, with reminders, a home screen widget, photos and yearly repeat. Works offline, no ads, no account. Try it free on Google Play: a 14-day trial starts on first launch, then a one-time unlock at 1.99 €. No subscription.
 
 Made in Finland. Contact: dreambuilderapps@gmail.com
 
@@ -38,5 +38,6 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 
 ## Optional
 
-- Google Play: https://play.google.com/store/apps/details?id=fi.uniaanet.app
+- Google Play (Sleep Sounds / Uniäänet): https://play.google.com/store/apps/details?id=fi.uniaanet.app
+- Google Play (Life Happenings / Merkkipäivät): https://play.google.com/store/apps/details?id=fi.dreambuilder.merkkipaivat
 - Sitemap: https://dream-builder-app.github.io/sitemap.xml
