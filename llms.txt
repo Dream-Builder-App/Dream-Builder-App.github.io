@@ -30,6 +30,20 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [Sleep sounds to drown out a snoring partner](https://dream-builder-app.github.io/en/sounds-to-drown-out-snoring/): Using a steady background to cover some snoring — masking only, not a treatment.
 - [Rain on a roof sleep sounds](https://dream-builder-app.github.io/en/rain-on-roof-sleep-sounds/): The indoor sound of rain on a roof, including mixing it with thunder or wind.
 - [Crackling fireplace sounds for sleep](https://dream-builder-app.github.io/en/fireplace-sounds-for-sleep/): Softer fireplace recordings as a night background, offline and without ads.
+- [Rain sounds vs white noise](https://dream-builder-app.github.io/en/rain-sounds-vs-white-noise/): How rain differs from white, pink and brown noise, and what Sleep Sounds does and does not include.
+- [Ocean sounds for sleep, no ads](https://dream-builder-app.github.io/en/ocean-sounds-for-sleep-no-ads/): Four offline wave recordings with a mixer, sleep timer and lock-screen play.
+
+## Guides – Life Happenings (English)
+
+- [Christmas countdown 2026](https://dream-builder-app.github.io/en/christmas-countdown-app/): Days until Christmas, Advent dates and how to keep a Christmas countdown with a widget and reminders.
+- [Free countdown app for Android](https://dream-builder-app.github.io/en/free-countdown-app-android/): What to look for in a countdown app and how Life Happenings counts days; free to try for 14 days.
+- [Countdown to your wedding](https://dream-builder-app.github.io/en/countdown-to-wedding/): A rough milestone timeline and reminders for the days before a wedding.
+- [Birthday reminder calendar or app](https://dream-builder-app.github.io/en/birthday-reminder-app-android/): Calendar versus a dedicated app, and how birthday reminders work in Life Happenings.
+
+## Guides – Merkkipäivät (Finnish)
+
+- [Päivälaskuri Androidille](https://dream-builder-app.github.io/fi/paivalaskuri-sovellus/): Päivälaskuri-sovellus: widget, muistutukset ja vuosittainen toisto.
+- [Hääpäivät vuosittain](https://dream-builder-app.github.io/fi/haapaivat-vuosittain/): Hääpäivien nimet 1.–85. vuosi (paperihäät, hopeahäät, kultahäät, timanttihäät) ja vinkki hääpäivän muistamiseen.
 
 ## Privacy
 

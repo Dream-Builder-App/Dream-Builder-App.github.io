@@ -57,3 +57,12 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 40px;colo
 .guide th,.guide td{border:1px solid var(--line);padding:.55em .7em;text-align:left;vertical-align:top;color:var(--mu)}
 .guide th{color:var(--tx);background:#0b1230;font-weight:650}
 .guide .faq h3{font-size:1.05rem;margin:1.25rem 0 .35rem;color:var(--tx)}
+
+/* Christmas countdown box and cross-app card */
+.countdown{margin:1.2rem 0 1.5rem;padding:18px 20px;border:1px solid var(--line);border-radius:18px;background:var(--card);box-shadow:0 0 24px #1e40ff22}
+.countdown .big{display:block;font-size:2.2rem;font-weight:800;line-height:1.15;color:var(--tx)}
+.countdown .sub{color:var(--mu);margin:.4rem 0 0}
+.guide .also{margin:26px 0 8px;padding:14px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.guide .also h2{font-size:1.05rem;margin:0 0 .4rem}
+.guide .also p{margin:0 0 .6em}
+.guide .also p:last-child{margin-bottom:0}
