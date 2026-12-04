@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dream-builder-app.github.io/sitemap.xml
+Sitemap: https://dreambuilderapps.app/sitemap.xml

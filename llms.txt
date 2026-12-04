@@ -10,48 +10,48 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 
 ## Home
 
-- [Dream Builder Apps (Finnish)](https://dream-builder-app.github.io/): Studio home page in Finnish, with both apps.
-- [Dream Builder Apps (English)](https://dream-builder-app.github.io/en/): Studio home page in English, with both apps.
+- [Dream Builder Apps (Finnish)](https://dreambuilderapps.app/): Studio home page in Finnish, with both apps.
+- [Dream Builder Apps (English)](https://dreambuilderapps.app/en/): Studio home page in English, with both apps.
 
 ## Guides (Finnish)
 
-- [Näin nukut meluisassa kerrostalossa](https://dream-builder-app.github.io/fi/nain-nukut-meluisassa-kerrostalossa/): Käytännön opas korvatulppiin, huoneen järjestelyyn, naapurille puhumiseen ja melun peittämiseen.
-- [Sadeäänet nukkumiseen ilman nettiä](https://dream-builder-app.github.io/fi/sadeaanet-nukkumiseen-ilman-nettia/): Miksi puhelimessa asuva sade on luotettavampi kuin video, ja miten sovelluksen sadeäänet toimivat ilman nettiä.
-- [Naapurin melu yöllä](https://dream-builder-app.github.io/fi/naapurin-melu-yolla/): Mitä luonnon äänillä voi ja mitä ei voi tehdä naapurin metelille yöllä.
-- [Äänet kuorsauksen peittämiseen](https://dream-builder-app.github.io/fi/aanet-kuorsauksen-peittamiseen/): Tasainen taustaääni kuorsauksen peittämiseen — vain peittämistä, ei hoitoa.
-- [Sade katolla – äänet nukkumiseen](https://dream-builder-app.github.io/fi/sade-katolla-nukkumiseen/): Sisätiloihin kuuluva sateen ääni katolla, myös ukkosen tai tuulen kanssa sekoitettuna.
-- [Takkatulen ääni nukkumiseen](https://dream-builder-app.github.io/fi/takkatulen-aani-nukkumiseen/): Pehmeämmät takkanauhoitteet yötaustaksi, ilman nettiä ja ilman mainoksia.
+- [Näin nukut meluisassa kerrostalossa](https://dreambuilderapps.app/fi/nain-nukut-meluisassa-kerrostalossa/): Käytännön opas korvatulppiin, huoneen järjestelyyn, naapurille puhumiseen ja melun peittämiseen.
+- [Sadeäänet nukkumiseen ilman nettiä](https://dreambuilderapps.app/fi/sadeaanet-nukkumiseen-ilman-nettia/): Miksi puhelimessa asuva sade on luotettavampi kuin video, ja miten sovelluksen sadeäänet toimivat ilman nettiä.
+- [Naapurin melu yöllä](https://dreambuilderapps.app/fi/naapurin-melu-yolla/): Mitä luonnon äänillä voi ja mitä ei voi tehdä naapurin metelille yöllä.
+- [Äänet kuorsauksen peittämiseen](https://dreambuilderapps.app/fi/aanet-kuorsauksen-peittamiseen/): Tasainen taustaääni kuorsauksen peittämiseen — vain peittämistä, ei hoitoa.
+- [Sade katolla – äänet nukkumiseen](https://dreambuilderapps.app/fi/sade-katolla-nukkumiseen/): Sisätiloihin kuuluva sateen ääni katolla, myös ukkosen tai tuulen kanssa sekoitettuna.
+- [Takkatulen ääni nukkumiseen](https://dreambuilderapps.app/fi/takkatulen-aani-nukkumiseen/): Pehmeämmät takkanauhoitteet yötaustaksi, ilman nettiä ja ilman mainoksia.
 
 ## Guides (English)
 
-- [How to sleep in a noisy apartment](https://dream-builder-app.github.io/en/how-to-sleep-in-a-noisy-apartment/): A practical guide to earplugs, room setup, talking to neighbors, and sound masking.
-- [Offline rain sounds for sleeping](https://dream-builder-app.github.io/en/rain-sounds-for-sleeping-offline/): Why rain that lives on the phone is more reliable than a video, and how the app’s rain recordings work without Wi-Fi.
-- [How to sleep with noisy neighbors](https://dream-builder-app.github.io/en/sleep-through-noisy-neighbors/): What nature-sound masking can and cannot do for neighbor noise at night.
-- [Sleep sounds to drown out a snoring partner](https://dream-builder-app.github.io/en/sounds-to-drown-out-snoring/): Using a steady background to cover some snoring — masking only, not a treatment.
-- [Rain on a roof sleep sounds](https://dream-builder-app.github.io/en/rain-on-roof-sleep-sounds/): The indoor sound of rain on a roof, including mixing it with thunder or wind.
-- [Crackling fireplace sounds for sleep](https://dream-builder-app.github.io/en/fireplace-sounds-for-sleep/): Softer fireplace recordings as a night background, offline and without ads.
-- [Rain sounds vs white noise](https://dream-builder-app.github.io/en/rain-sounds-vs-white-noise/): How rain differs from white, pink and brown noise, and what Sleep Sounds does and does not include.
-- [Ocean sounds for sleep, no ads](https://dream-builder-app.github.io/en/ocean-sounds-for-sleep-no-ads/): Four offline wave recordings with a mixer, sleep timer and lock-screen play.
+- [How to sleep in a noisy apartment](https://dreambuilderapps.app/en/how-to-sleep-in-a-noisy-apartment/): A practical guide to earplugs, room setup, talking to neighbors, and sound masking.
+- [Offline rain sounds for sleeping](https://dreambuilderapps.app/en/rain-sounds-for-sleeping-offline/): Why rain that lives on the phone is more reliable than a video, and how the app’s rain recordings work without Wi-Fi.
+- [How to sleep with noisy neighbors](https://dreambuilderapps.app/en/sleep-through-noisy-neighbors/): What nature-sound masking can and cannot do for neighbor noise at night.
+- [Sleep sounds to drown out a snoring partner](https://dreambuilderapps.app/en/sounds-to-drown-out-snoring/): Using a steady background to cover some snoring — masking only, not a treatment.
+- [Rain on a roof sleep sounds](https://dreambuilderapps.app/en/rain-on-roof-sleep-sounds/): The indoor sound of rain on a roof, including mixing it with thunder or wind.
+- [Crackling fireplace sounds for sleep](https://dreambuilderapps.app/en/fireplace-sounds-for-sleep/): Softer fireplace recordings as a night background, offline and without ads.
+- [Rain sounds vs white noise](https://dreambuilderapps.app/en/rain-sounds-vs-white-noise/): How rain differs from white, pink and brown noise, and what Sleep Sounds does and does not include.
+- [Ocean sounds for sleep, no ads](https://dreambuilderapps.app/en/ocean-sounds-for-sleep-no-ads/): Four offline wave recordings with a mixer, sleep timer and lock-screen play.
 
 ## Guides – Life Happenings (English)
 
-- [Christmas countdown 2026](https://dream-builder-app.github.io/en/christmas-countdown-app/): Days until Christmas, Advent dates and how to keep a Christmas countdown with a widget and reminders.
-- [Free countdown app for Android](https://dream-builder-app.github.io/en/free-countdown-app-android/): What to look for in a countdown app and how Life Happenings counts days; free to try for 14 days.
-- [Countdown to your wedding](https://dream-builder-app.github.io/en/countdown-to-wedding/): A rough milestone timeline and reminders for the days before a wedding.
-- [Birthday reminder calendar or app](https://dream-builder-app.github.io/en/birthday-reminder-app-android/): Calendar versus a dedicated app, and how birthday reminders work in Life Happenings.
+- [Christmas countdown 2026](https://dreambuilderapps.app/en/christmas-countdown-app/): Days until Christmas, Advent dates and how to keep a Christmas countdown with a widget and reminders.
+- [Free countdown app for Android](https://dreambuilderapps.app/en/free-countdown-app-android/): What to look for in a countdown app and how Life Happenings counts days; free to try for 14 days.
+- [Countdown to your wedding](https://dreambuilderapps.app/en/countdown-to-wedding/): A rough milestone timeline and reminders for the days before a wedding.
+- [Birthday reminder calendar or app](https://dreambuilderapps.app/en/birthday-reminder-app-android/): Calendar versus a dedicated app, and how birthday reminders work in Life Happenings.
 
 ## Guides – Merkkipäivät (Finnish)
 
-- [Päivälaskuri Androidille](https://dream-builder-app.github.io/fi/paivalaskuri-sovellus/): Päivälaskuri-sovellus: widget, muistutukset ja vuosittainen toisto.
-- [Hääpäivät vuosittain](https://dream-builder-app.github.io/fi/haapaivat-vuosittain/): Hääpäivien nimet 1.–85. vuosi (paperihäät, hopeahäät, kultahäät, timanttihäät) ja vinkki hääpäivän muistamiseen.
+- [Päivälaskuri Androidille](https://dreambuilderapps.app/fi/paivalaskuri-sovellus/): Päivälaskuri-sovellus: widget, muistutukset ja vuosittainen toisto.
+- [Hääpäivät vuosittain](https://dreambuilderapps.app/fi/haapaivat-vuosittain/): Hääpäivien nimet 1.–85. vuosi (paperihäät, hopeahäät, kultahäät, timanttihäät) ja vinkki hääpäivän muistamiseen.
 
 ## Privacy
 
-- [Uniäänet privacy policy (Finnish)](https://dream-builder-app.github.io/uniaanet/): Privacy policy for the Finnish-language app listing.
-- [Sleep Sounds privacy policy (English)](https://dream-builder-app.github.io/uniaanet/en/): Privacy policy for Sleep Sounds – Restful Night.
+- [Uniäänet privacy policy (Finnish)](https://dreambuilderapps.app/uniaanet/): Privacy policy for the Finnish-language app listing.
+- [Sleep Sounds privacy policy (English)](https://dreambuilderapps.app/uniaanet/en/): Privacy policy for Sleep Sounds – Restful Night.
 
 ## Optional
 
 - Google Play (Sleep Sounds / Uniäänet): https://play.google.com/store/apps/details?id=fi.uniaanet.app
 - Google Play (Life Happenings / Merkkipäivät): https://play.google.com/store/apps/details?id=fi.dreambuilder.merkkipaivat
-- Sitemap: https://dream-builder-app.github.io/sitemap.xml
+- Sitemap: https://dreambuilderapps.app/sitemap.xml
