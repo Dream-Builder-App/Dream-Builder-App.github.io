@@ -21,6 +21,8 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [Äänet kuorsauksen peittämiseen](https://dreambuilderapps.app/fi/aanet-kuorsauksen-peittamiseen/): Tasainen taustaääni kuorsauksen peittämiseen — vain peittämistä, ei hoitoa.
 - [Sade katolla – äänet nukkumiseen](https://dreambuilderapps.app/fi/sade-katolla-nukkumiseen/): Sisätiloihin kuuluva sateen ääni katolla, myös ukkosen tai tuulen kanssa sekoitettuna.
 - [Takkatulen ääni nukkumiseen](https://dreambuilderapps.app/fi/takkatulen-aani-nukkumiseen/): Pehmeämmät takkanauhoitteet yötaustaksi, ilman nettiä ja ilman mainoksia.
+- [Sadeäänet vai valkoinen kohina](https://dreambuilderapps.app/fi/sadeaanet-vai-valkoinen-kohina/): Miten sade eroaa valkoisesta, pinkistä ja ruskeasta kohinasta, ja mitä Uniäänet sisältää ja mitä ei.
+- [Meren äänet nukkumiseen ilman mainoksia](https://dreambuilderapps.app/fi/meriaanet-nukkumiseen-ilman-mainoksia/): Neljä aaltonauhoitetta, jotka toimivat ilman nettiä, mikseri, uniajastin ja toisto lukitusnäytöltä.
 
 ## Guides (English)
 
