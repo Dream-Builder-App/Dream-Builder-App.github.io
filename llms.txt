@@ -51,6 +51,8 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 
 - [Uniäänet privacy policy (Finnish)](https://dreambuilderapps.app/uniaanet/): Privacy policy for the Finnish-language app listing.
 - [Sleep Sounds privacy policy (English)](https://dreambuilderapps.app/uniaanet/en/): Privacy policy for Sleep Sounds – Restful Night.
+- [Kauppalista taskussa privacy policy (Finnish)](https://dreambuilderapps.app/kauppalista/): Privacy policy for the Finnish-language app listing.
+- [Pocket Shopping List privacy policy (English)](https://dreambuilderapps.app/kauppalista/en/): Privacy policy for Pocket Shopping List.
 
 ## Optional
 
