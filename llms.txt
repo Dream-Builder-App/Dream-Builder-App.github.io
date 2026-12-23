@@ -53,6 +53,8 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [Sleep Sounds: Offline Nature privacy policy (English)](https://dreambuilderapps.app/uniaanet/en/): Privacy policy for Sleep Sounds: Offline Nature.
 - [Kauppalista & Kuittisovellus privacy policy (Finnish)](https://dreambuilderapps.app/kauppalista/): Privacy policy for the Finnish-language app listing.
 - [Simple Grocery List & Receipts privacy policy (English)](https://dreambuilderapps.app/kauppalista/en/): Privacy policy for Simple Grocery List & Receipts.
+- [Päivälaskuri & Syntymäpäivät privacy policy (Finnish)](https://dreambuilderapps.app/merkkipaivat/): Privacy policy for Päivälaskuri & Syntymäpäivät.
+- [Birthday Reminder & Countdown privacy policy (English)](https://dreambuilderapps.app/merkkipaivat/en/): Privacy policy for Birthday Reminder & Countdown.
 
 ## Additional languages (DE, ES, FR, IT, PT-BR, PL)
 
@@ -60,6 +62,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [Homepage (DE)](https://dreambuilderapps.app/de/): Schlafgeräusche – Offline and Birthday Reminder & Countdown.
 - [Privacy – Schlafgeräusche – Offline](https://dreambuilderapps.app/uniaanet/de/)
 - [Privacy – Einkaufsliste & Kassenbon App](https://dreambuilderapps.app/kauppalista/de/)
+- [Privacy – Tageszähler & Geburtstage](https://dreambuilderapps.app/merkkipaivat/de/)
 - [regengeraeusche-zum-einschlafen-offline](https://dreambuilderapps.app/de/regengeraeusche-zum-einschlafen-offline/)
 - [kaminfeuer-geraeusche-zum-einschlafen](https://dreambuilderapps.app/de/kaminfeuer-geraeusche-zum-einschlafen/)
 - [meeresrauschen-zum-einschlafen-ohne-werbung](https://dreambuilderapps.app/de/meeresrauschen-zum-einschlafen-ohne-werbung/)
@@ -78,6 +81,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [Homepage (ES)](https://dreambuilderapps.app/es/): Sonidos para dormir: Offline and Birthday Reminder & Countdown.
 - [Privacy – Sonidos para dormir: Offline](https://dreambuilderapps.app/uniaanet/es/)
 - [Privacy – Lista de la Compra y Tickets](https://dreambuilderapps.app/kauppalista/es/)
+- [Privacy – Cuenta regresiva y Cumpleaños](https://dreambuilderapps.app/merkkipaivat/es/)
 - [sonidos-de-lluvia-para-dormir-sin-internet](https://dreambuilderapps.app/es/sonidos-de-lluvia-para-dormir-sin-internet/)
 - [sonido-de-chimenea-para-dormir](https://dreambuilderapps.app/es/sonido-de-chimenea-para-dormir/)
 - [sonido-del-mar-para-dormir-sin-anuncios](https://dreambuilderapps.app/es/sonido-del-mar-para-dormir-sin-anuncios/)
@@ -96,6 +100,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [Homepage (FR)](https://dreambuilderapps.app/fr/): Sons pour dormir : Hors ligne and Birthday Reminder & Countdown.
 - [Privacy – Sons pour dormir : Hors ligne](https://dreambuilderapps.app/uniaanet/fr/)
 - [Privacy – Liste de Courses & Tickets](https://dreambuilderapps.app/kauppalista/fr/)
+- [Privacy – Rappel Anniversaire & Décompte](https://dreambuilderapps.app/merkkipaivat/fr/)
 - [bruit-de-pluie-pour-dormir-hors-ligne](https://dreambuilderapps.app/fr/bruit-de-pluie-pour-dormir-hors-ligne/)
 - [bruit-de-cheminee-pour-dormir](https://dreambuilderapps.app/fr/bruit-de-cheminee-pour-dormir/)
 - [bruit-des-vagues-pour-dormir-sans-pub](https://dreambuilderapps.app/fr/bruit-des-vagues-pour-dormir-sans-pub/)
@@ -114,6 +119,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [Homepage (IT)](https://dreambuilderapps.app/it/): Suoni per dormire – Offline and Birthday Reminder & Countdown.
 - [Privacy – Suoni per dormire – Offline](https://dreambuilderapps.app/uniaanet/it/)
 - [Privacy – Lista della Spesa & Scontrini](https://dreambuilderapps.app/kauppalista/it/)
+- [Privacy – Promemoria Compleanni & Giorni](https://dreambuilderapps.app/merkkipaivat/it/)
 - [suoni-della-pioggia-per-dormire-offline](https://dreambuilderapps.app/it/suoni-della-pioggia-per-dormire-offline/)
 - [suono-del-camino-per-dormire](https://dreambuilderapps.app/it/suono-del-camino-per-dormire/)
 - [suono-del-mare-per-dormire-senza-pubblicita](https://dreambuilderapps.app/it/suono-del-mare-per-dormire-senza-pubblicita/)
@@ -132,6 +138,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [Homepage (PT)](https://dreambuilderapps.app/pt/): Sons para dormir – Offline and Birthday Reminder & Countdown.
 - [Privacy – Sons para dormir – Offline](https://dreambuilderapps.app/uniaanet/pt/)
 - [Privacy – Lista de Compras Supermercado](https://dreambuilderapps.app/kauppalista/pt/)
+- [Privacy – Lembrete de Aniversário & Dias](https://dreambuilderapps.app/merkkipaivat/pt/)
 - [som-de-chuva-para-dormir-offline](https://dreambuilderapps.app/pt/som-de-chuva-para-dormir-offline/)
 - [som-de-lareira-para-dormir](https://dreambuilderapps.app/pt/som-de-lareira-para-dormir/)
 - [som-do-mar-para-dormir-sem-anuncios](https://dreambuilderapps.app/pt/som-do-mar-para-dormir-sem-anuncios/)
@@ -150,6 +157,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [Homepage (PL)](https://dreambuilderapps.app/pl/): Dźwięki do snu – Offline and Birthday Reminder & Countdown.
 - [Privacy – Dźwięki do snu – Offline](https://dreambuilderapps.app/uniaanet/pl/)
 - [Privacy – Lista Zakupów i Paragony](https://dreambuilderapps.app/kauppalista/pl/)
+- [Privacy – Odliczanie Dni i Urodziny](https://dreambuilderapps.app/merkkipaivat/pl/)
 - [odglosy-deszczu-do-spania-offline](https://dreambuilderapps.app/pl/odglosy-deszczu-do-spania-offline/)
 - [odglosy-kominka-do-spania](https://dreambuilderapps.app/pl/odglosy-kominka-do-spania/)
 - [szum-morza-do-spania-bez-reklam](https://dreambuilderapps.app/pl/szum-morza-do-spania-bez-reklam/)
