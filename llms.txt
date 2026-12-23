@@ -2,9 +2,9 @@
 
 > Dream Builder Apps is an app studio from Finland. We make clear, ad-free Android apps with no tracking.
 
-Sleep Sounds – Restful Night (Finnish name: Uniäänet – Levollinen yö) is an Android app with 23 calming nature sounds — rain, rain on a roof, fireplace, stream, ocean, wind and thunder — for sleep and for masking everyday noise. The sounds are built into the app, so they work offline. There is a mixer (up to five sounds at once), a sleep timer with a gentle fade-out, and lock-screen play and pause. No ads, no tracking, no account. The app does not include white noise, and it is not a medical app. Try it free on Google Play: a 7-day trial starts on first launch, then a monthly subscription at the price shown in the store.
+Sleep Sounds: Offline Nature (Finnish name: Uniäänet – Sade ja takkatuli) is an Android app with 23 calming nature sounds — rain, rain on a roof, fireplace, stream, ocean, wind and thunder — for sleep and for masking everyday noise. The sounds are built into the app, so they work offline. There is a mixer (up to five sounds at once), a sleep timer with a gentle fade-out, and lock-screen play and pause. No ads, no tracking, no account. The app does not include white noise, and it is not a medical app. Try it free on Google Play: a 7-day trial starts on first launch, then a monthly subscription at the price shown in the store.
 
-Life Happenings (Finnish name: Merkkipäivät – Muistuttaja) is an Android countdown app for birthdays, anniversaries and other important dates. It is not a calendar: it shows only the dates that matter, with reminders, a home screen widget, photos and yearly repeat. Works offline, no ads, no account. Try it free on Google Play: a 14-day trial starts on first launch, then a one-time unlock at 1.99 €. No subscription.
+Birthday Reminder & Countdown (Finnish name: Päivälaskuri & Syntymäpäivät) is an Android countdown app for birthdays, anniversaries and other important dates. It is not a calendar: it shows only the dates that matter, with reminders, a home screen widget, photos and yearly repeat. Works offline, no ads, no account. Try it free on Google Play: a 14-day trial starts on first launch, then a one-time unlock at 1.99 €. No subscription.
 
 Made in Finland. Contact: dreambuilderapps@gmail.com
 
@@ -35,14 +35,14 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [Rain sounds vs white noise](https://dreambuilderapps.app/en/rain-sounds-vs-white-noise/): How rain differs from white, pink and brown noise, and what Sleep Sounds does and does not include.
 - [Ocean sounds for sleep, no ads](https://dreambuilderapps.app/en/ocean-sounds-for-sleep-no-ads/): Four offline wave recordings with a mixer, sleep timer and lock-screen play.
 
-## Guides – Life Happenings (English)
+## Guides – Birthday Reminder & Countdown (English)
 
 - [Christmas countdown 2026](https://dreambuilderapps.app/en/christmas-countdown-app/): Days until Christmas, Advent dates and how to keep a Christmas countdown with a widget and reminders.
-- [Free countdown app for Android](https://dreambuilderapps.app/en/free-countdown-app-android/): What to look for in a countdown app and how Life Happenings counts days; free to try for 14 days.
+- [Free countdown app for Android](https://dreambuilderapps.app/en/free-countdown-app-android/): What to look for in a countdown app and how Birthday Reminder & Countdown counts days; free to try for 14 days.
 - [Countdown to your wedding](https://dreambuilderapps.app/en/countdown-to-wedding/): A rough milestone timeline and reminders for the days before a wedding.
-- [Birthday reminder calendar or app](https://dreambuilderapps.app/en/birthday-reminder-app-android/): Calendar versus a dedicated app, and how birthday reminders work in Life Happenings.
+- [Birthday reminder calendar or app](https://dreambuilderapps.app/en/birthday-reminder-app-android/): Calendar versus a dedicated app, and how birthday reminders work in Birthday Reminder & Countdown.
 
-## Guides – Merkkipäivät (Finnish)
+## Guides – Päivälaskuri & Syntymäpäivät (Finnish)
 
 - [Päivälaskuri Androidille](https://dreambuilderapps.app/fi/paivalaskuri-sovellus/): Päivälaskuri-sovellus: widget, muistutukset ja vuosittainen toisto.
 - [Hääpäivät vuosittain](https://dreambuilderapps.app/fi/haapaivat-vuosittain/): Hääpäivien nimet 1.–85. vuosi (paperihäät, hopeahäät, kultahäät, timanttihäät) ja vinkki hääpäivän muistamiseen.
@@ -50,12 +50,12 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 ## Privacy
 
 - [Uniäänet privacy policy (Finnish)](https://dreambuilderapps.app/uniaanet/): Privacy policy for the Finnish-language app listing.
-- [Sleep Sounds privacy policy (English)](https://dreambuilderapps.app/uniaanet/en/): Privacy policy for Sleep Sounds – Restful Night.
-- [Kauppalista taskussa privacy policy (Finnish)](https://dreambuilderapps.app/kauppalista/): Privacy policy for the Finnish-language app listing.
-- [Pocket Shopping List privacy policy (English)](https://dreambuilderapps.app/kauppalista/en/): Privacy policy for Pocket Shopping List.
+- [Sleep Sounds: Offline Nature privacy policy (English)](https://dreambuilderapps.app/uniaanet/en/): Privacy policy for Sleep Sounds: Offline Nature.
+- [Kauppalista & Kuittisovellus privacy policy (Finnish)](https://dreambuilderapps.app/kauppalista/): Privacy policy for the Finnish-language app listing.
+- [Simple Grocery List & Receipts privacy policy (English)](https://dreambuilderapps.app/kauppalista/en/): Privacy policy for Simple Grocery List & Receipts.
 
 ## Optional
 
-- Google Play (Sleep Sounds / Uniäänet): https://play.google.com/store/apps/details?id=fi.uniaanet.app
-- Google Play (Life Happenings / Merkkipäivät): https://play.google.com/store/apps/details?id=fi.dreambuilder.merkkipaivat
+- Google Play (Sleep Sounds: Offline Nature / Uniäänet – Sade ja takkatuli): https://play.google.com/store/apps/details?id=fi.uniaanet.app
+- Google Play (Birthday Reminder & Countdown / Päivälaskuri & Syntymäpäivät): https://play.google.com/store/apps/details?id=fi.dreambuilder.merkkipaivat
 - Sitemap: https://dreambuilderapps.app/sitemap.xml
