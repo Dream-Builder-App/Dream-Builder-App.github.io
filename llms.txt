@@ -23,6 +23,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [Takkatulen ääni nukkumiseen](https://dreambuilderapps.app/fi/takkatulen-aani-nukkumiseen/): Pehmeämmät takkanauhoitteet yötaustaksi, ilman nettiä ja ilman mainoksia.
 - [Sadeäänet vai valkoinen kohina](https://dreambuilderapps.app/fi/sadeaanet-vai-valkoinen-kohina/): Miten sade eroaa valkoisesta, pinkistä ja ruskeasta kohinasta, ja mitä Uniäänet sisältää ja mitä ei.
 - [Meren äänet nukkumiseen ilman mainoksia](https://dreambuilderapps.app/fi/meriaanet-nukkumiseen-ilman-mainoksia/): Neljä aaltonauhoitetta, jotka toimivat ilman nettiä, mikseri, uniajastin ja toisto lukitusnäytöltä.
+- [Miksi sovelluksissamme ei ole mainoksia](https://dreambuilderapps.app/fi/sovellus-ilman-mainoksia/): Miksi Dream Builder Appsin sovelluksissa ei ole mainoksia, miten mainokset häiritsevät käyttöä ja voivat kerätä tietoja, ja miksi sovelluksista pyydetään pieni maksu ilmaisen kokeilun jälkeen.
 
 ## Guides (English)
 
@@ -34,6 +35,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [Crackling fireplace sounds for sleep](https://dreambuilderapps.app/en/fireplace-sounds-for-sleep/): Softer fireplace recordings as a night background, offline and without ads.
 - [Rain sounds vs white noise](https://dreambuilderapps.app/en/rain-sounds-vs-white-noise/): How rain differs from white, pink and brown noise, and what Sleep Sounds does and does not include.
 - [Ocean sounds for sleep, no ads](https://dreambuilderapps.app/en/ocean-sounds-for-sleep-no-ads/): Four offline wave recordings with a mixer, sleep timer and lock-screen play.
+- [Why our apps have no ads](https://dreambuilderapps.app/en/apps-without-ads/): Why Dream Builder Apps makes apps without ads, how ads interrupt use and can collect data, and why the apps ask a small payment after a free trial.
 
 ## Guides – Birthday Reminder & Countdown (English)
 
@@ -76,6 +78,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [weihnachten-countdown](https://dreambuilderapps.app/de/weihnachten-countdown/)
 - [hochzeit-countdown](https://dreambuilderapps.app/de/hochzeit-countdown/)
 - [hochzeitstage-liste](https://dreambuilderapps.app/de/hochzeitstage-liste/)
+- [apps-ohne-werbung](https://dreambuilderapps.app/de/apps-ohne-werbung/)
 
 ### Spanish (Español)
 - [Homepage (ES)](https://dreambuilderapps.app/es/): Sonidos para dormir: Offline and Birthday Reminder & Countdown.
@@ -95,6 +98,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [cuenta-regresiva-para-navidad](https://dreambuilderapps.app/es/cuenta-regresiva-para-navidad/)
 - [cuenta-regresiva-para-la-boda](https://dreambuilderapps.app/es/cuenta-regresiva-para-la-boda/)
 - [aniversarios-de-boda-por-ano](https://dreambuilderapps.app/es/aniversarios-de-boda-por-ano/)
+- [aplicaciones-sin-anuncios](https://dreambuilderapps.app/es/aplicaciones-sin-anuncios/)
 
 ### French (Français)
 - [Homepage (FR)](https://dreambuilderapps.app/fr/): Sons pour dormir : Hors ligne and Birthday Reminder & Countdown.
@@ -114,6 +118,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [compte-a-rebours-noel](https://dreambuilderapps.app/fr/compte-a-rebours-noel/)
 - [compte-a-rebours-mariage](https://dreambuilderapps.app/fr/compte-a-rebours-mariage/)
 - [noces-de-mariage-par-annee](https://dreambuilderapps.app/fr/noces-de-mariage-par-annee/)
+- [applications-sans-publicite](https://dreambuilderapps.app/fr/applications-sans-publicite/)
 
 ### Italian (Italiano)
 - [Homepage (IT)](https://dreambuilderapps.app/it/): Suoni per dormire – Offline and Birthday Reminder & Countdown.
@@ -133,6 +138,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [conto-alla-rovescia-natale](https://dreambuilderapps.app/it/conto-alla-rovescia-natale/)
 - [conto-alla-rovescia-matrimonio](https://dreambuilderapps.app/it/conto-alla-rovescia-matrimonio/)
 - [anniversari-di-matrimonio-nomi](https://dreambuilderapps.app/it/anniversari-di-matrimonio-nomi/)
+- [app-senza-pubblicita](https://dreambuilderapps.app/it/app-senza-pubblicita/)
 
 ### Portuguese – Brazil (Português)
 - [Homepage (PT)](https://dreambuilderapps.app/pt/): Sons para dormir – Offline and Birthday Reminder & Countdown.
@@ -152,6 +158,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [contagem-regressiva-para-o-natal](https://dreambuilderapps.app/pt/contagem-regressiva-para-o-natal/)
 - [contagem-regressiva-casamento](https://dreambuilderapps.app/pt/contagem-regressiva-casamento/)
 - [bodas-de-casamento-por-ano](https://dreambuilderapps.app/pt/bodas-de-casamento-por-ano/)
+- [aplicativos-sem-anuncios](https://dreambuilderapps.app/pt/aplicativos-sem-anuncios/)
 
 ### Polish (Polski)
 - [Homepage (PL)](https://dreambuilderapps.app/pl/): Dźwięki do snu – Offline and Birthday Reminder & Countdown.
@@ -171,6 +178,7 @@ Made in Finland. Contact: dreambuilderapps@gmail.com
 - [odliczanie-do-swiat-bozego-narodzenia](https://dreambuilderapps.app/pl/odliczanie-do-swiat-bozego-narodzenia/)
 - [odliczanie-do-slubu](https://dreambuilderapps.app/pl/odliczanie-do-slubu/)
 - [rocznice-slubu-nazwy](https://dreambuilderapps.app/pl/rocznice-slubu-nazwy/)
+- [aplikacje-bez-reklam](https://dreambuilderapps.app/pl/aplikacje-bez-reklam/)
 
 ## Optional
 
