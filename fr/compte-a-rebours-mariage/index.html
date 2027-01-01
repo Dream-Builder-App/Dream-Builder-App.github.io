@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Compte à rebours mariage – jours, étapes clés et rappels</title>
-<meta name="description" content="Suivez le compte à rebours de votre mariage avec les étapes importantes et des rappels sur Android, sans pub ni abonnement.">
+<title>Compte à rebours mariage : les jours avant le jour J</title>
+<meta name="description" content="Compte à rebours mariage : calculez combien de jours il reste avant le jour J, puis gardez la date sur votre téléphone avec widget et rappels, sans pub.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Dream Builder Apps">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="it_IT"><meta property="og:locale:alternate" content="pt_BR"><meta property="og:locale:alternate" content="pl_PL">
 <meta property="og:url" content="https://dreambuilderapps.app/fr/compte-a-rebours-mariage/">
-<meta property="og:title" content="Compte à rebours mariage – jours, étapes clés et rappels">
-<meta property="og:description" content="Suivez le compte à rebours de votre mariage avec les étapes importantes et des rappels sur Android, sans pub ni abonnement.">
+<meta property="og:title" content="Compte à rebours mariage : les jours avant le jour J">
+<meta property="og:description" content="Compte à rebours mariage : calculez combien de jours il reste avant le jour J, puis gardez la date sur votre téléphone avec widget et rappels, sans pub.">
 <meta property="og:image" content="https://dreambuilderapps.app/assets/img/logo.jpg">
 <meta property="og:image:width" content="900">
 <meta property="og:image:height" content="506">
@@ -47,8 +47,8 @@
     },
     {
       "@type": "Article",
-      "headline": "Compte à rebours jusqu'à votre mariage",
-      "description": "Suivez le compte à rebours de votre mariage avec les étapes importantes et des rappels sur Android, sans pub ni abonnement.",
+      "headline": "Compte à rebours mariage : les jours avant le jour J",
+      "description": "Compte à rebours mariage : calculez combien de jours il reste avant le jour J, puis gardez la date sur votre téléphone avec widget et rappels, sans pub.",
       "inLanguage": "fr",
       "mainEntityOfPage": "https://dreambuilderapps.app/fr/compte-a-rebours-mariage/",
       "datePublished": "2026-12-23",
@@ -106,6 +106,14 @@
             "@type": "Answer",
             "text": "Non. Toutes vos dates et photos restent sur votre téléphone."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment faire un compte à rebours avant le mariage ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Choisissez la date du mariage dans le calculateur en haut de cette page : il affiche le nombre de jours restants. Pour voir ce nombre chaque jour sur l’écran d’accueil, ajoutez la date dans Rappel Anniversaire & Décompte et placez le widget."
+          }
         }
       ]
     }
@@ -118,8 +126,21 @@
 <header><a class="logo" href="../"><img src="../../assets/img/logo-icon.jpg" width="40" height="40" alt="">Dream Builder <span>Apps</span></a><nav aria-label="Navigation"><a href="../#apps">Apps</a><a href="../#about">À propos</a><a href="../#contact">Contact</a><span class="lang-switch" role="group" aria-label="Langue"><a class="lang-switch__opt" href="../../" hreflang="fi" lang="fi">FI</a><a class="lang-switch__opt" href="../../en/countdown-to-wedding/" hreflang="en" lang="en">EN</a><a class="lang-switch__opt" href="../../de/hochzeit-countdown/" hreflang="de" lang="de">DE</a><a class="lang-switch__opt" href="../../es/cuenta-regresiva-para-la-boda/" hreflang="es" lang="es">ES</a><span class="lang-switch__opt is-active" lang="fr" aria-current="true">FR</span><a class="lang-switch__opt" href="../../it/conto-alla-rovescia-matrimonio/" hreflang="it" lang="it">IT</a><a class="lang-switch__opt" href="../../pt/contagem-regressiva-casamento/" hreflang="pt-BR" lang="pt-BR">PT</a><a class="lang-switch__opt" href="../../pl/odliczanie-do-slubu/" hreflang="pl" lang="pl">PL</a></span></nav></header>
 <main class="guide">
 <p class="crumb"><a href="../">Dream Builder Apps</a> / <a href="../#mp">Rappel Anniversaire &amp; Décompte</a></p>
-<h1>Compte à rebours jusqu'à votre mariage</h1>
+<h1>Compte à rebours mariage : combien de jours avant le jour J ?</h1>
 <p class="lede">Voir les jours défiler jusqu'au mariage donne le sourire, et découper l'attente en quelques jalons simples évite le stress de dernière minute.</p>
+<h2>Calculer les jours avant votre mariage</h2>
+<p>Choisissez la date de votre mariage pour voir combien de jours il reste. Le calcul se fait dans votre navigateur ; la date n’est envoyée nulle part.</p>
+<p><label for="wd-date">Date du mariage : </label><input type="date" id="wd-date"> <button type="button" id="wd-go">Calculer</button></p>
+<p id="wd-out" aria-live="polite"></p>
+<script>
+(function(){var i=document.getElementById("wd-date"),b=document.getElementById("wd-go"),o=document.getElementById("wd-out");
+function f(){if(!i.value){o.textContent="Choisissez d’abord une date.";return;}var p=i.value.split("-"),d=new Date(+p[0],+p[1]-1,+p[2]),n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+var days=Math.round((d-t)/86400000);
+if(days>0){var w=Math.floor(days/7),r=days%7;o.textContent="J-"+days+" : il reste "+days+(days>1?" jours":" jour")+" avant votre mariage"+(w>0?", soit "+w+(w>1?" semaines":" semaine")+(r?" et "+r+(r>1?" jours":" jour"):""):"")+".";}
+else if(days===0){o.textContent="C’est aujourd’hui : félicitations !";}else{o.textContent="Cette date est passée depuis "+(-days)+(-days>1?" jours.":" jour.");}}
+b.addEventListener("click",f);i.addEventListener("change",f);})();
+</script>
+
 <h2>Une date principale et quelques jalons</h2>
 <p>En plus du jour J, ajouter trois ou quatre dates intermédiaires rend l'organisation beaucoup plus sereine.</p>
 <table>
@@ -137,6 +158,7 @@
 <section class="faq"><h2>Questions fréquentes</h2>
 <h3>Peut-on garder la date pour les anniversaires de mariage ?</h3><p>Oui, la répétition annuelle suit ensuite chaque anniversaire automatiquement.</p>
 <h3>Faut-il créer un compte en ligne ?</h3><p>Non. Toutes vos dates et photos restent sur votre téléphone.</p>
+<h3>Comment faire un compte à rebours avant le mariage ?</h3><p>Choisissez la date du mariage dans le calculateur en haut de cette page : il affiche le nombre de jours restants. Pour voir ce nombre chaque jour sur l’écran d’accueil, ajoutez la date dans Rappel Anniversaire &amp; Décompte et placez le widget.</p>
 </section>
 <div class="shots"><img src="../../assets/img/mp-fr-1.webp" width="360" height="640" loading="lazy" alt="Rappel Anniversaire &amp; Décompte – Compte à rebours des jours"><img src="../../assets/img/mp-fr-2.webp" width="360" height="640" loading="lazy" alt="Rappel Anniversaire &amp; Décompte – Anniversaires et âges"><img src="../../assets/img/mp-fr-3.webp" width="360" height="640" loading="lazy" alt="Rappel Anniversaire &amp; Décompte – Rappels et widget"></div>
 <p class="small">Made in Finland.</p>
